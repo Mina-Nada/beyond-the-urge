@@ -218,3 +218,5 @@ footer a{color:#E9CFA6}
 .past-lives{background:var(--parchment)}
 .past-lives .lead-sm{color:var(--earth);max-width:36em;margin-bottom:28px}
 .past-lives .paths{max-width:none;margin-inline:0}
+
+@media (min-width:1000px){.lives .paths,.past-lives .paths{grid-template-columns:repeat(3,1fr);max-width:1120px}}
