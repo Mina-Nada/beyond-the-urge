@@ -203,7 +203,7 @@ footer a{color:#E9CFA6}
 .path-card .live-box{margin:0 0 18px}
 
 .path-card .art.med{background:#270408}
-.path-card .art.med img{object-fit:contain;object-position:center;padding:10px}
+.path-card .art.med img{object-fit:cover;object-position:center}
 .path-card .art.portrait img{object-position:50% 0%}
 
 /* Past lives */
@@ -219,4 +219,4 @@ footer a{color:#E9CFA6}
 .past-lives .lead-sm{color:var(--earth);max-width:36em;margin-bottom:28px}
 .past-lives .paths{max-width:none;margin-inline:0}
 
-@media (min-width:1000px){.lives .paths,.past-lives .paths{grid-template-columns:repeat(3,1fr);max-width:1120px}}
+.lives .paths,.past-lives .paths{max-width:1000px;margin-inline:auto}
