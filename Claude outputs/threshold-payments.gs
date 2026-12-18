@@ -21,11 +21,13 @@
 
 var CONFIG = {
   GROUP_LINK: 'https://chat.whatsapp.com/JnMm1B7pcFuEMhyQFpCvoS',
-  AMOUNT: 550,
+  AMOUNT: 600,
   // Words that must appear on the receipt (any one of them) to prove it went to you
   // Shown under "To" on the payer's receipt: your handle, or your masked name (e.g. MINA M****** ...)
   RECIPIENT_HINTS: ['mmikhail@instapay', 'mina m', 'مينا م', 'مينا ميشيل'],
-  MAX_AGE_DAYS: 21,              // reject receipts older than this (only when a date is readable)
+  MAX_AGE_DAYS: 21,
+  // While testing: a card with the words THRESHOLD TEST CARD passes and is marked TEST. Set to false before sharing the page.
+  TEST_MODE: true,              // reject receipts older than this (only when a date is readable)
   NOTIFY_EMAIL: '',              // leave empty to email the script owner
   SHEET_NAME: 'THE THRESHOLD — Registrations & payments (private)',
   FOLDER_NAME: 'THE THRESHOLD — payment screenshots'
@@ -83,9 +85,11 @@ function payment_(d) {
   var file = folder_().createFile(blob);
 
   var text = ocr_(blob);
-  var check = checkReceipt_(text, sh);
+  var check = (CONFIG.TEST_MODE && /threshold\s*test\s*card/i.test(text))
+    ? { ok: true, ref: 'TEST-' + Date.now(), amount: true, recipient: true, date: '', reasons: ['TEST CARD · not a payment'] }
+    : checkReceipt_(text, sh);
 
-  var status = check.ok ? 'Paid · verified' : 'Paid · needs review';
+  var status = check.ref && String(check.ref).indexOf('TEST-') === 0 ? 'TEST · not a payment' : (check.ok ? 'Paid · verified' : 'Paid · needs review');
   sh.getRange(row, 8, 1, 8).setValues([[status, new Date(), check.ref || '', check.amount ? 'Yes' : 'No',
     check.recipient ? 'Yes' : 'No', check.date || '', file.getUrl(), check.reasons.join('; ')]]);
 

@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=20261218e">
-<script src="../assets/site.js?v=20261218e" defer></script>
+<link rel="stylesheet" href="../assets/style.css?v=20261219a">
+<script src="../assets/site.js?v=20261219a" defer></script>
 <style>
 /* Threshold: parchment and burgundy from the poster; threads gathered from the past, woven toward what comes next */
 .th-hero{background:radial-gradient(110% 80% at 80% 0%,#FBF1E3 0%,var(--dawn) 55%,var(--parchment) 100%);padding-bottom:clamp(56px,9vw,96px)}
@@ -78,7 +78,10 @@ html:not([lang="en"]) .th-role{letter-spacing:.02em;font-size:15px}
 .th-details{background:linear-gradient(180deg,var(--sand),var(--parchment))}
 .th-card{background:var(--offwhite);border:1px solid rgba(184,137,78,.45);border-radius:26px;padding:clamp(22px,5vw,40px);max-width:860px;margin-inline:auto;box-shadow:0 30px 60px -40px rgba(58,29,36,.45)}
 .th-card .terms div{grid-template-columns:10em 1fr}
-.th-card .terms .ex dd{font-weight:600;color:var(--wine)}
+.th-card .terms .ex dd{color:var(--espresso)}
+.was{color:var(--earth);text-decoration-thickness:1px;text-decoration-color:rgba(81,43,51,.7)}
+.now{font-weight:700;color:var(--wine);font-size:1.15em;margin-inline:6px}
+.gift{display:inline-block;font-size:13.5px;font-weight:600;color:#FFF4E4;background:var(--wine);border-radius:999px;padding:2px 10px;vertical-align:middle}
 .th-card .bring{margin:20px 0 0;padding:14px 16px;border-radius:14px;background:rgba(81,43,51,.06);border:1px solid rgba(81,43,51,.18)}
 
 .th-final{background:var(--wine-deep);color:var(--offwhite);text-align:center}
@@ -169,7 +172,7 @@ html[lang="en"] .done .sign{font-family:"Cormorant Garamond",serif;font-style:it
       </ul>
       <div class="cta-row">
         <a class="btn btn-primary" href="#register"><span class="l-ar">احجز مكانك</span><span class="l-en">Reserve Your Spot</span></a>
-        <a class="link" href="#journey"><span class="l-ar">شوف رحلة اللقاء</span><span class="l-en">See the journey</span></a>
+        <a class="link" href="#details"><span class="l-ar">شوف تفاصيل اللقاء</span><span class="l-en">See the details</span></a>
       </div>
     </div>
     <div class="th-poster">
@@ -197,42 +200,6 @@ html[lang="en"] .done .sign{font-family:"Cormorant Garamond",serif;font-style:it
     <p>As we approach the end of 2026, we invite you to gather with us in a space of reflection, connection and collective creation.</p>
     <p>Together, we'll honor what the past year has taught us, release what we no longer need to carry, explore the possibilities of 2027, and open ourselves to what is yet to unfold.</p>
     <p class="th-quote">More than an end-of-year gathering, THE THRESHOLD is an invitation to celebrate what we've become and participate in creating what comes next.</p>
-  </div>
-</section>
-
-<section class="th-journey" id="journey" aria-labelledby="h-journey">
-  <div class="wrap">
-    <h2 id="h-journey"><span class="l-ar">رحلة اللقاء</span><span class="l-en">The Journey</span></h2>
-    <ol class="th-steps">
-      <li class="th-step"><span class="knot" aria-hidden="true">1</span>
-        <h3><span class="l-ar">نلملم خيوط ما مضى</span><span class="l-en">Gathering the Threads of the Past</span></h3>
-        <p class="l-ar">تأمّل التجارب والدروس والتحوّلات اللي شكّلت رحلتك على مدار <bdi>2026</bdi>.</p>
-        <p class="l-en">Reflect on the experiences, lessons and transformations that have shaped your journey throughout 2026.</p></li>
-      <li class="th-step"><span class="knot" aria-hidden="true">2</span>
-        <h3><span class="l-ar">امتنان وتحرّر</span><span class="l-en">Gratitude &amp; Release</span></h3>
-        <p class="l-ar">كرّم اللي كان، واعترف باللي علّمهولك، وافسح مكان للي جاي.</p>
-        <p class="l-en">Honor what has been, recognize what it has taught you, and make space for what comes next.</p></li>
-      <li class="th-step"><span class="knot" aria-hidden="true">3</span>
-        <h3><span class="l-ar">نفك شفرة اللي جاي</span><span class="l-en">Crack the Code of What's Next</span></h3>
-        <p class="l-ar">استكشف الأنماط والمعاني والاحتمالات اللي بتتشكّل، واللي ممكن ترسم الفصل الجاي من حياتنا.</p>
-        <p class="l-en">Explore the emerging patterns, themes and possibilities that may shape the next chapter of our lives.</p></li>
-      <li class="th-step"><span class="knot" aria-hidden="true">4</span>
-        <h3><span class="l-ar">نفتح الجسم للي جاي</span><span class="l-en">Opening the Body for What's Next</span></h3>
-        <p class="l-ar">من خلال التنفّس والحركة الجسدية، عدّي حدود الفهم العقلي، وافتح مساحة جوه جسمك تسيب فيها القديم وتستقبل الجديد.</p>
-        <p class="l-en">Through breathwork and embodied movement, move beyond intellectual understanding and create space within the body to release the old and welcome the new.</p></li>
-      <li class="th-step reveal"><span class="knot" aria-hidden="true">5</span>
-        <h3><span class="l-ar">كشف خاص</span><span class="l-en">A Special Reveal</span></h3>
-        <p class="l-ar">كن من أول اللي يكتشفوا حاجة بنحضّرها سوا، ومعاها هدية خاصة للي هيكونوا معانا في اليوم ده بس.</p>
-        <p class="l-en">Be among the first to discover something we've been preparing together, with a special gift exclusively for those joining us on the day.</p></li>
-      <li class="th-step"><span class="knot" aria-hidden="true">6</span>
-        <h3><span class="l-ar">من «أنا» لـ«إحنا»: الشبكة الحيّة</span><span class="l-en">From Me to We: The Living Network</span></h3>
-        <p class="l-ar">شارك في تجربة نسج جماعي، تتجمّع فيها دروسنا وأمنياتنا ونوايانا الفردية لتكوّن قطعة فنية مشتركة، هتفضل تكبر بعد اللقاء.</p>
-        <p class="l-en">Take part in a collective weaving experience where our individual lessons, wishes and intentions come together to form a shared piece of art, something that will continue to grow beyond this gathering.</p></li>
-      <li class="th-step"><span class="knot" aria-hidden="true">7</span>
-        <h3><span class="l-ar">الدمج وتأمّل الختام</span><span class="l-en">Integration &amp; Closing Meditation</span></h3>
-        <p class="l-ar">اجمع التجربة كلها في تأمل موجّه، تثبّت فيه اللي اكتشفته، وتخطو بوعي ناحية السنة الجديدة.</p>
-        <p class="l-en">Bring the experience together through a guided meditation, anchoring what you've discovered and consciously stepping toward the new year.</p></li>
-    </ol>
   </div>
 </section>
 
@@ -302,14 +269,14 @@ html[lang="en"] .done .sign{font-family:"Cormorant Garamond",serif;font-style:it
         <div><dt>بداية اللقاء</dt><dd>٢:١٥ بالظبط</dd></div>
         <div><dt>الختام</dt><dd>٥:٠٠ مساءً</dd></div>
         <div><dt>المكان</dt><dd>بيت كارلا، المعادي، القاهرة</dd></div>
-        <div class="ex"><dt>قيمة المشاركة</dt><dd>٥٥٠ جنيه، بإنستاباي بعد التسجيل</dd></div>
+        <div class="ex"><dt>قيمة المشاركة</dt><dd><s class="was">١٢٠٠ جنيه</s> <span class="now">٦٠٠ جنيه</span> <span class="gift">هدية نهاية السنة: خصم ٥٠٪</span><br><span class="small">بإنستاباي بعد التسجيل</span></dd></div>
       </dl>
       <dl class="terms l-en">
         <div><dt>Arrival &amp; Welcome</dt><dd>2:00 PM</dd></div>
         <div><dt>Official Start</dt><dd>2:15 PM sharp</dd></div>
         <div><dt>Closing</dt><dd>5:00 PM</dd></div>
         <div><dt>Location</dt><dd>Carla’s House, Maadi, Cairo</dd></div>
-        <div class="ex"><dt>Exchange</dt><dd>EGP 550, via InstaPay after you register</dd></div>
+        <div class="ex"><dt>Exchange</dt><dd><s class="was">EGP 1,200</s> <span class="now">EGP 600</span> <span class="gift">Year-end gift: 50% off</span><br><span class="small">Via InstaPay after you register</span></dd></div>
       </dl>
       <p class="bring"><span class="l-ar">ياريت توصل في ميعادك، والبس هدوم مريحة تسمح بالحركة، وتعالَ بقلب مفتوح للتجربة والتواصل.</span><span class="l-en">We encourage you to arrive on time, wear comfortable clothing that allows for movement, and bring an openness to experience and connect.</span></p>
     </div>
@@ -331,7 +298,7 @@ html[lang="en"] .done .sign{font-family:"Cormorant Garamond",serif;font-style:it
       <div id="reg-view">
         <span class="eyebrow"><span class="l-ar">التسجيل</span><span class="l-en">Registration</span></span>
         <h2 id="h-reg"><span class="l-ar">احجز مكانك</span><span class="l-en">Reserve your spot</span></h2>
-        <p class="reg-sub"><span class="l-ar">قيمة المشاركة <strong>٥٥٠ جنيه</strong>. بعد التسجيل هتكمّلها بإنستاباي علشان نأكد مكانك.</span><span class="l-en">Exchange: <strong>EGP 550</strong>. After you register, you'll complete it through InstaPay to confirm your spot.</span></p>
+        <p class="reg-sub"><span class="l-ar">قيمة المشاركة <s class="was">١٢٠٠ جنيه</s> <strong>٦٠٠ جنيه</strong>، هدية نهاية السنة بخصم ٥٠٪. بعد التسجيل هتكمّلها بإنستاباي علشان نأكد مكانك.</span><span class="l-en">Exchange: <s class="was">EGP 1,200</s> <strong>EGP 600</strong>, our year-end gift of 50% off. After you register, you'll complete it through InstaPay to confirm your spot.</span></p>
         <form id="reg" novalidate>
           <div class="field" data-req="text">
             <label for="r-name"><span class="l-ar">الاسم بالكامل</span><span class="l-en">Full Name</span> <span class="req">*</span></label>
@@ -374,9 +341,9 @@ html[lang="en"] .done .sign{font-family:"Cormorant Garamond",serif;font-style:it
           <h3><span class="l-ar">أكّد مكانك</span><span class="l-en">Confirm your spot</span></h3>
           <ol class="steps2">
             <li>
-              <p class="l-ar">حوّل <strong>٥٥٠ جنيه</strong> بإنستاباي على <span class="handle">mmikhail@instapay</span>، أو من الزرار ده:</p>
-              <p class="l-en">Send your exchange of <strong>EGP 550</strong> through InstaPay to <span class="handle">mmikhail@instapay</span>, or use this button:</p>
-              <a class="btn btn-primary" href="https://ipn.eg/S/mmikhail/instapay/2Nqmkq" target="_blank" rel="noopener"><span class="l-ar">ادفع ٥٥٠ جنيه بإنستاباي</span><span class="l-en">Pay EGP 550 with InstaPay</span></a>
+              <p class="l-ar">حوّل <strong>٦٠٠ جنيه</strong> بإنستاباي على <span class="handle">mmikhail@instapay</span>، أو من الزرار ده:</p>
+              <p class="l-en">Send your exchange of <strong>EGP 600</strong> through InstaPay to <span class="handle">mmikhail@instapay</span>, or use this button:</p>
+              <a class="btn btn-primary" href="https://ipn.eg/S/mmikhail/instapay/2Nqmkq" target="_blank" rel="noopener"><span class="l-ar">ادفع ٦٠٠ جنيه بإنستاباي</span><span class="l-en">Pay EGP 600 with InstaPay</span></a>
             </li>
             <li>
               <p class="l-ar">ارفع سكرين شوت التحويل هنا، وهنبعت لك لينك جروب اللقاء على طول.</p>
