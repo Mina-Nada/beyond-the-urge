@@ -220,3 +220,18 @@ footer a{color:#E9CFA6}
 .past-lives .paths{max-width:none;margin-inline:0}
 
 .lives .paths,.past-lives .paths{max-width:1000px;margin-inline:auto}
+
+/* Featured card: The Threshold */
+.path-card.feature{grid-column:1/-1}
+.path-card .art.poster-tall{aspect-ratio:3/4;background:var(--parchment)}
+.path-card .art.poster-tall img{object-fit:cover}
+@media (min-width:760px){
+  .path-card.feature{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+  .path-card.feature .art.poster-tall{aspect-ratio:auto;min-height:100%;height:auto}
+  .path-card.feature .art.poster-tall img{object-fit:contain;background:var(--parchment)}
+  .path-card.feature .body{padding:clamp(24px,4vw,44px);justify-content:center}
+}
+.th-name{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(32px,6vw,46px);margin:0;direction:ltr;text-align:start;unicode-bidi:isolate}
+html:not([lang="en"]) .th-name{text-align:right}
+.th-sub{font-family:"Noto Naskh Arabic",serif;font-size:22px;color:var(--wine);margin:6px 0 12px}
+html[lang="en"] .th-sub{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:24px}
