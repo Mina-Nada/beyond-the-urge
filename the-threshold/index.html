@@ -429,7 +429,7 @@ html[lang="en"] .done .sign{font-family:"Cormorant Garamond",serif;font-style:it
     e.preventDefault();
     if (!validate()) return;
     data = { id: id, name: v('r-name'), email: v('r-email').toLowerCase(), phone: v('r-phone'),
-      first: (form.querySelector('input[type=radio]:checked') || {}).value || '', updates: document.getElementById('r-updates').checked };
+      first: (form.querySelector('input[type=radio]:checked') || {}).value || '', updates: document.getElementById('r-updates').checked, lang: ar() ? 'ar' : 'en' };
     post(Object.assign({ action: 'register' }, data)).catch(function () {});
     document.getElementById('reg-view').style.display = 'none';
     var d = document.getElementById('reg-done'); d.classList.add('show'); d.focus();
